@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation bar</title>
+    <style>
+        body ul{
+            background-color: crimson;
+            border: solid white 3px;
+            color: bisque;
+            padding: 5px;
+        }
+        body{ background-color: rgb(175, 128, 128);}
+ul{
+    list-style-type:none;
+}
+ul li:hover{
+                background-color: cornsilk;
+                color:crimson;   
+}
+ul li{ 
+    display: inline-block;
+    padding: 10px;
+}
+.dropdown {
+    display: none;
+    position: absolute;
+background:linear-gradient( red blue pink);
+    padding: 10px;
+}
+ul li:hover .dropdown{
+margin-left: 0.29cm;
+margin-top: 0.25cm;
+display: block;
+position: absolute;
+}
+
+.dropdown .li{
+    margin-top: 5px;
+    margin-left: 0;
+}
+.button:hover{ background-color: crimson;}
+main{
+    position:relative;
+    height: 300px;
+    width:100%;
+    margin-top: 100px;
+}
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+    display: inline-block;
+}
+
+nav ul li a:hover {
+    background-color: white;
+    color: crimson;
+}
+    </style>
+
+</head>
+<body>
+    
+    <nav>
+        <ul>
+         <li><a href="index.html">home</a></li>       
+         <li><a href="about us.html">about us</a></li>          
+         <li><a href="woman health.html">woman health</a>
+         <div class="dropdown">
+            <ul>
+                <li><a href="mental health.html">mental health</a></li><br>
+               <li><a href="pregnany motherhood.html">pregnany motherhood</a></li><br>
+               <li><a href="menstrual health.html"></a>menstrual health</a> </li> <br>
+                <li><a href="women' s fitness.html"></a>women's fitness</li><br>
+                <li><a href="woman 's Rights.html">woman's Rights</a></li><br>
+                <li><a href="self care.html">self care</a></li><br>
+                <li><a href="relationships.html">relationships</a></li><br>
+                <li><a href="marriage  family life.html">marriage  family life </a></li><br>
+                <li><a href="parentting.html">parentting</a></li>
+            </ul>
+        </div>
+            
+         </li>          
+         <li><a href="beauty tipe.html">beauty tipe</a> </li>          
+         <li><a href="skin care.html">skin care</a></li>
+         <li><a href="woman satety.html">woman satety</a></li>                
+         <li><a href="inspiratipnal woman.html">inspiratipnal woman</a>
+                     <div class="dropdown">
+                   <ul>
+                    <li><a href="hair care.html">hair care</a></li><br>
+                    <li><a href="fashion style.html">fashion style</a></li><br>
+                    <li><a href="woman education.html">woman education</a> </li><br>
+                    <li><a href="career jobs.html">career jobs</a></li><br><br><br>
+                    <li><a href="woman entrpeneurship.html">woman entrpeneurship</a></li><br>
+                    <li><a href="healthy diet hutrition.html">healthy diet hutrition</a></li><br>
+                    <li><a href="blog Articles.html">blog Articles</a></li><br>
+                    <li><a href="contact us .html">contact us</a></li>
+
+                   </ul>
+                   </div>
+         </li>          
+        </ul>
+    </nav>
+
+</body>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fffafa;
+    color: #0f0e0e;
+}
+header {
+    background: white;
+    padding: 22px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 10px #00000010;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #e64b91;
+}
+
+.logo span {
+    color: #333;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 22px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #e64b91;
+}
+.hero {
+    padding: 65px 8%;
+    background: linear-gradient(120deg, #ffe1ed, #f5e8ff);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.hero-content {
+    max-width: 500px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: #b52e72;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #e64b91;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+}
+
+.hero img {
+    width: 45%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+.categories {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 30px;
+    color: #b52e72;
+    margin-bottom: 30px;
+}
+
+.category-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.category {
+    background: white;
+    padding: 25px 10px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px #00000010;
+    color: #d83f85;
+    font-size: 18px;
+    font-weight: bold;
+}
+.articles {
+    padding: 40px 8%;
+}
+
+.article-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.article {
+    background: rgb(148, 26, 26);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 3px 15px #00000012;
+}
+
+.article img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.article-content {
+    padding: 20px;
+}
+
+.article-content small {
+    color: #e64b91;
+    font-weight: bold;
+}
+
+.article-content h3 {
+    margin: 12px 0;
+    font-size: 19px;
+}
+
+.article-content p {
+    color: #777;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.read-more {
+    display: inline-block;
+    margin-top: 15px;
+    color: #e64b91;
+    text-decoration: none;
+    font-weight: bold;
+}
+.about {
+    background: #fff0f6;
+    padding: 55px 8%;
+    text-align: center;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+    color: #666;
+}
+.newsletter {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.newsletter input {
+    padding: 14px;
+    width: 280px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    outline: none;
+    margin-top: 20px;
+}
+
+.newsletter button {
+    padding: 14px 25px;
+    border: none;
+    background: #e64b91;
+    color: white;
+    border-radius: 25px;
+    cursor: pointer;
+}
+footer {
+    background: #30222b;
+    color: white;
+    padding: 35px 8%;
+    text-align: center;
+}
+
+footer p {
+    margin-top: 12px;
+    color: #ddd;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+
+</style>
+</head>
+
+<body>
+<header>
+    <div class="logo">Woman <span>Life.</span></div>
+</header>
+<section class="hero">
+    <div class="hero-content">
+        <h1>Welcome to Woman Life</h1>
+
+        <p>
+            Discover the latest fashion trends, beauty tips,
+            healthy lifestyle ideas, delicious recipes and
+            everything that makes your life beautiful.
+        </p>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=900"
+         alt="Woman Fashion">
+</section>
+<section class="categories">
+    <h2 class="section-title">Explore Categories</h2>
+
+    <div class="category-list">
+        <div class="category"> Health</div>
+        <div class="category"> Showbiz</div>
+        <div class="category"> Lifestyle</div>
+        <div class="category"> Beauty</div>
+        <div class="category"> Recipes</div>
+        <div class="category"> Fashion</div>
+        <div class="category"> Relationships</div>
+        <div class="category"> Useful Tips</div>
+    </div>
+</section>
+<section class="articles" id="articles">
+
+    <h2 class="section-title">Latest Articles</h2>
+
+    <div class="article-grid">
+
+        <div class="article" id="health">
+            <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=700"
+                 alt="Healthy lifestyle">
+            <div class="article-content">
+                <small>HEALTH</small>
+                <h3>Simple Ways to Live a Healthy Life</h3>
+                <p>Learn simple daily habits to improve your health and feel better every day.</p>
+                <a href="#" class="read-more">Read More </a>
+            </div>
+        </div>
+
+        <div class="article" id="showbiz">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=700"
+                 alt="Fashion and celebrity">
+            <div class="article-content">
+                <small>SHOWBIZ</small>
+                <h3>Latest Celebrity Fashion Trends</h3>
+                <p>Explore beautiful fashion trends and the latest celebrity style inspiration.</p>
+            </div>
+        </div>
+
+        <div class="article" id="lifestyle">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=700"
+                 alt="Lifestyle">
+            <div class="article-content">
+                <small>LIFESTYLE</small>
+                <h3>Make Your Everyday Life Beautiful</h3>
+                <p>Discover inspiring ideas for a peaceful and beautiful lifestyle</p>
+            </div>
+        </div>
+
+        <div class="article" id="recipes">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=700"
+                 alt="Healthy food">
+            <div class="article-content">
+                <small>RECIPES</small>
+                <h3>Delicious and Healthy Food Recipes</h3>
+                <p>Try easy and delicious recipes for your family and loved ones.</p>
+            </div>
+        </div>
+
+        <div class="article">
+            <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=700"
+                 alt="Women's fashion">
+            <div class="article-content">
+                <small>FASHION</small>
+                <h3>Beautiful Fashion Ideas for Women</h3>
+                <p>Find new outfit ideas and make your personal style stand out.</p>
+            </div>
+        </div>
+
+        <div class="article" id="tips">
+            <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=700"
+                 alt="Beauty tips">
+            <div class="article-content">
+                <small>BEAUTY TIPS</small>
+                <h3>Everyday Beauty and Skincare Tips</h3>
+                <p>Simple beauty tips to help you take care of yourself.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+<section class="about">
+    <h2 class="section-title">About Woman Life</h2>
+    <p>
+        Woman Life is a lifestyle platform created for women.
+        We share useful information about health, beauty,
+        fashion, relationships, recipes and everyday life.
+        Our goal is to inspire women to live a happy,
+        healthy and beautiful life.
+    </p>
+</section>
+<section class="newsletter">
+    <h2 class="section-title">Subscribe to Our Newsletter</h2>
+    <p>Get the latest articles and updates in your inbox.</p>
+
+    <form onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit">Subscribe</button>
+    </form>
+</section>
+<footer>
+    <h2>Woman Life</h2>
+    <p>Beauty  Fashion  Health  Lifestyle</p>
+
+    <br>
+
+    <p> 2026 Woman Life. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
+
+</html>
+

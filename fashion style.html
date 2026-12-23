@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Woman Life - Fashion Style</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fff8fa;
+}
+
+   header{ 
+  display: flex;
+  justify-content: space-between;
+  align-items: center;           
+  padding: 15px 40px;            
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #d63384;
+}
+
+.logo span {
+    color: #333;
+}
+
+.navbar ul {
+    display: flex;
+        justify-content: flex-end;
+    list-style: none;
+    gap: 50px;
+    justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #444;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover,
+.navbar ul li a.active {
+    color: #e91e63;
+}
+.hero {
+    height: 550px;
+    background: linear-gradient(
+        rgba(0,0,0,0.25),
+        rgba(0,0,0,0.25)
+    ),
+    url("897131188297667551.jfif")
+    center/cover;
+
+    display: flex;
+    align-items: center;
+    padding: 8%;
+}
+
+.hero-text {
+    color: white;
+}
+
+.hero-text h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero-text h1 span {
+    color: #ffb6d2;
+}
+
+.hero-text p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #d63384;
+    color: white;
+    padding: 13px 28px;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+.btn:hover {
+    background: #a61e63;
+}
+.about {
+    text-align: center;
+    padding: 70px 10%;
+}
+
+h2 {
+    color: #d63384;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    color: #555;
+    font-size: 17px;
+    line-height: 1.8;
+}
+.fashion {
+    text-align: center;
+    padding: 60px 8%;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.card {
+    background: white;
+    width: 300px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px #ddd;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #d63384;
+    margin: 15px;
+}
+
+.card p {
+    color: #666;
+    padding-bottom: 20px;
+}
+.collection {
+    text-align: center;
+    padding: 80px 20px;
+    background: #ffe1ec;
+}
+
+.collection p {
+    margin-bottom: 25px;
+    color: #555;
+}
+footer {
+    background: #29202a;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h2 {
+    color: #ff9fc5;
+}
+
+footer p {
+    margin: 12px;
+}
+
+
+</style>
+<body>
+
+    <header>
+        <nav class="navbar">
+        <div class="logo">Woman<span>Life</span></div>
+
+
+         <ul>
+            <li><a href="pregnany motherhood.html">pregnany motherhood</a></li>
+            <li><a href="menstrual health.html">menstrual health</a></li>
+            <li><a href="women' s fitness.html">women' s fitness</a></li>
+            <li><a href="woman 's Rights.html"></a>woman 's Rights</a></a></li>
+            <li><a href="self care.html">self care</a></li>
+            <li><a href="relationships.html">relationships</a></li>
+        </ul>
+        </nav>
+
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Discover Your<br><span>Fashion Style</span></h1>
+            <p>Fashion is not just about clothes, it's about expressing yourself.</p>
+            <a href="#collection" class="btn">Explore Fashion</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>Welcome To Woman Life</h2>
+        <p>
+            Woman Life is your destination for modern fashion,
+            stylish outfits and the latest ladies trends.
+            Be confident, beautiful and fashionable every day!
+        </p>
+    </section>
+
+    <section id="fashion" class="fashion">
+        <h2>Our Fashion Style</h2>
+
+        <div class="cards">
+            <div class="card">
+                <img src="1132514637581973495.jfif" alt="Ladies fashion">
+                <h3>Western Wear</h3>
+                <p>Modern and stylish outfits.</p>
+            </div>
+
+            <div class="card">
+                <img src="1150317929856866814.jfif" alt="Traditional dress">
+                <h3>Traditional Wear</h3>
+                <p>Beautiful traditional fashion.</p>
+            </div>
+
+            <div class="card">
+                <img src="897131188297667551.jfif" alt="Fashion shopping">
+                <h3>Casual Style</h3>
+                <p>Comfortable everyday fashion.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="collection" class="collection">
+        <h2>Latest Collection</h2>
+        <p>Look Beautiful, Feel Confident!</p>
+        <a href="#contact" class="btn">Shop Now</a>
+    </section>
+
+    <footer id="contact">
+        <h2>Woman Life</h2>
+        <p>Fashion | Beauty | Lifestyle</p>
+        <p>Email: womanlife@gmail.com</p>
+        <p>© 2026 Woman Life. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

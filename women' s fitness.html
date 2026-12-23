@@ -1,0 +1,319 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Woman Life | Women Fitness</title>
+    <link rel="stylesheet" href="fitness.css">
+</head>
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fff8fa;
+    color: #333;
+}
+
+
+header {
+    background: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px #ddd;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #d63384;
+}
+
+.logo span, footer span {
+    color: #444;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 20px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #bd397c;
+}
+.hero {
+    min-height: 500px;
+    background:
+    linear-gradient(90deg, rgba(0,0,0,.65), rgba(0,0,0,.1)),
+    url("pexels-cesar-o-neill-26650613-29259712.jpg")
+    center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #d63384;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #a91d63;
+    transform: translateY(-3px);
+}
+.intro {
+    text-align: center;
+    padding: 65px 10%;
+}
+
+.intro h2, .programs h2, .tips h2 {
+    color: #d63384;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.intro p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+    color: #666;
+}
+.programs {
+    padding: 60px 8%;
+    text-align: center;
+    background: #fff0f5;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.card {
+    background: white;
+    width: 300px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px #ddd;
+    transition: 0.3s;
+    padding-bottom: 25px;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #d63384;
+    margin: 20px 10px 10px;
+}
+
+.card p {
+    color: #666;
+    padding: 0 18px;
+    line-height: 1.6;
+}
+.tips {
+    text-align: center;
+    padding: 65px 8%;
+}
+
+.tip-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.tip {
+    background: white;
+    padding: 30px 15px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #e5d5dc;
+}
+
+.tip h3 {
+    color: #d63384;
+    margin-bottom: 15px;
+}
+
+.tip p {
+    color: #666;
+    line-height: 1.6;
+}
+.motivation {
+    text-align: center;
+    background: #d63384;
+    color: white;
+    padding: 70px 10%;
+}
+
+.motivation h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.motivation p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.motivation .btn {
+    background: white;
+    color: #d63384;
+}
+footer {
+    background: #29232a;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+    line-height: 2;
+}
+
+footer h2 {
+    color: #d63384;
+}
+
+</style>
+<body>
+    <header>
+        <div class="logo">Woman<span>Life</span></div>
+        <nav>
+        <a href="fashion style.html">fashion style</a>
+        <a href="career jobs.html">career job</a>
+        <a href="contact us .html">contact us</a>
+        <a href="relationships.html">relationships</a>
+        <a href="skin care.html">skin care</a>
+    </nav>
+    </header>
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Strong Women,<br>Healthy Life!</h1>
+            <p>
+                Empower your body and mind with healthy habits,
+                daily workouts and a balanced lifestyle.
+            </p>
+            <a href="#programs" class="btn">Explore Fitness</a>
+        </div>
+    </section>
+    <section class="intro">
+        <h2>Your Fitness, Your Strength</h2>
+        <p>
+            Fitness is not just about looking good. It is about
+            feeling strong, staying active and living a healthy life.
+            Take care of yourself with Woman Life.
+        </p>
+    </section>
+    <section class="programs" id="programs">
+        <h2>Our Fitness Programs</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="pexels-andreas-suwardy-2152085739-40021617.jpg">
+                <h3>Yoga & Meditation</h3>
+                <p>Improve flexibility, reduce stress and find inner peace.</p>
+            </div>
+
+            <div class="card">
+                <img src="pexels-jeny-godjali-2159216127-40020612.jpg">
+                <h3>Strength Training</h3>
+                <p>Build strength, improve stamina and feel confident.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1538805060514-97d9cc17730c?w=600" alt="Cardio workout">
+                <h3>Cardio Workout</h3>
+                <p>Keep your heart healthy with walking, running and cycling.</p>
+            </div>
+
+        </div>
+    </section>
+    <section class="tips">
+        <h2>Daily Fitness Tips</h2>
+
+        <div class="tip-container">
+            <div class="tip">
+                <h3> Stay Hydrated</h3>
+                <p>Drink enough water throughout the day.</p>
+            </div>
+
+            <div class="tip">
+                <h3> Eat Healthy</h3>
+                <p>Choose balanced meals with fruits and vegetables.</p>
+            </div>
+
+            <div class="tip">
+                <h3> Stay Active</h3>
+                <p>Try to include daily physical activity in your routine.</p>
+            </div>
+
+            <div class="tip">
+                <h3> Get Enough Sleep</h3>
+                <p>Give your body enough time to rest and recover.</p>
+            </div>
+        </div>
+    </section>
+    <section class="motivation">
+        <h2>Believe in Yourself!</h2>
+        <p>
+            "A healthy woman is a powerful woman.
+            Start small, stay consistent and celebrate your progress."
+        </p>
+    </section>
+    <footer>
+        <h2>Woman<span>Life</span></h2>
+        <p>Empowering Women Towards a Healthier Life.</p>
+        <p>© 2026 Woman Life. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

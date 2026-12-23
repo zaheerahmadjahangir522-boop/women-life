@@ -1,0 +1,375 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Woman Life - Blog & Articles</title>
+    <link rel="stylesheet" href="blog.css">
+</head>
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fff8fb;
+    color: #333;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.logo {
+    font-size: 30px;
+    color: #c2185b;
+}
+
+.logo span,
+footer span {
+    color: #f06292;
+}
+
+.navbar ul {
+    display: flex;
+        justify-content: flex-end;
+
+
+    list-style: none;
+    gap: 22px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #444;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover,
+.navbar ul li a.active {
+    color: #e91e63;
+}
+.hero {
+    height: 400px;
+    background: linear-gradient(
+        rgba(80, 10, 40, 0.65),
+        rgba(80, 10, 40, 0.65)
+    ),
+    url("https://images.unsplash.com/photo-1497366754035-f200968a6e72")
+    center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero-content h1 {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.btn {
+    display: inline-block;
+    background: #e91e63;
+    color: white;
+    padding: 13px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ad1457;
+}
+.blog-section {
+    padding: 70px 8%;
+}
+
+.section-title {
+    text-align: center;
+    color: #c2185b;
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 45px;
+}
+
+.blog-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.blog-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.blog-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(194,24,91,0.18);
+}
+
+.blog-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.blog-info {
+    padding: 25px;
+}
+
+.category {
+    display: inline-block;
+    background: #fce4ec;
+    color: #c2185b;
+    padding: 7px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.blog-info h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+    color: #333;
+}
+
+.blog-info p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.blog-info a {
+    text-decoration: none;
+    color: #e91e63;
+    font-weight: bold;
+}
+
+.blog-info a:hover {
+    color: #880e4f;
+}
+.newsletter {
+    text-align: center;
+    background: #fce4ec;
+    padding: 60px 20px;
+}
+
+.newsletter h2 {
+    color: #ad1457;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.newsletter p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.newsletter input {
+    padding: 14px;
+    width: 280px;
+    border: none;
+    border-radius: 25px;
+    outline: none;
+}
+
+.newsletter button {
+    padding: 14px 25px;
+    border: none;
+    background: #e91e63;
+    color: white;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.newsletter button:hover {
+    background: #ad1457;
+}
+footer {
+    background: #3e1830;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer h2 {
+    color: white;
+    margin-bottom: 12px;
+}
+
+footer p {
+    margin: 10px 0;
+    color: #f8dce8;
+}
+
+.copyright {
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+</style>
+<body>
+<header>
+    <nav class="navbar">
+        <h2 class="logo">Woman<span>Life</span></h2>
+         <ul>
+            <li><a href="pregnany motherhood.html">pregnany motherhood</a></li>
+            <li><a href="menstrual health.html">menstrual health</a></li>
+            <li><a href="women' s fitness.html">women' s fitness</a></li>
+            <li><a href="woman 's Rights.html"></a>woman 's Rights</a></a></li>
+            <li><a href="self care.html">self care</a></li>
+            <li><a href="relationships.html">relationships</a></li>
+        </ul>
+        </nav>
+
+
+</header>
+<section class="hero">
+    <div class="hero-content">
+        <h1>Blog & Articles</h1>
+        <p>
+            Explore inspiring stories, useful tips and helpful
+            information for every woman.
+        </p>
+        <a href="#articles" class="btn">Explore Articles</a>
+    </div>
+</section>
+<section class="blog-section" id="articles">
+
+    <h2 class="section-title">Latest Articles</h2>
+    <p class="subtitle">Learn, Grow and Get Inspired</p>
+
+    <div class="blog-container">
+        <div class="blog-card">
+            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173"
+                 alt="Women Education">
+            <div class="blog-info">
+                <span class="category">Education</span>
+                <h3>Importance of Women's Education</h3>
+                <p>
+                    Education gives women confidence, knowledge
+                    and the power to build a better future.
+                </p>
+                <a href="woman education.html">woman education →</a>
+            </div>
+        </div>
+        <div class="blog-card">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061"
+                 alt="Healthy Food">
+            <div class="blog-info">
+                <span class="category">Health</span>
+                <h3>Healthy Diet for Women</h3>
+                <p>
+                    Discover healthy eating habits and nutrition
+                    tips for a balanced lifestyle.
+                </p>
+                <a href="healthy diet hutrition.html">healthy diet hutrition →</a>
+            </div>
+        </div>
+        <div class="blog-card">
+            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902"
+                 alt="Women Career">
+            <div class="blog-info">
+                <span class="category">Career</span>
+                <h3>How to Build a Successful Career</h3>
+                <p>
+                    Learn useful skills and practical tips to
+                    achieve your professional goals.
+                </p>
+                <a href="career jobs.html">career jobs →</a>
+            </div>
+        </div>
+        <div class="blog-card">
+            <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72"
+                 alt="Women Business">
+            <div class="blog-info">
+                <span class="category">Business</span>
+                <h3>Women in Entrepreneurship</h3>
+                <p>
+                    Get inspired by women entrepreneurs and
+                    learn how to start your own business.
+                </p>
+                <a href="woman entrpeneurship.html">woman entrpeneurship →</a>
+            </div>
+        </div>
+        <div class="blog-card">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2"
+                 alt="Women Confidence">
+            <div class="blog-info">
+                <span class="category">Lifestyle</span>
+                <h3>Build Your Self Confidence</h3>
+                <p>
+                    Simple ways to improve your confidence
+                    and become a stronger woman.
+                </p>
+                <a href="fashion style.html">fashion style →</a>
+            </div>
+        </div>
+        <div class="blog-card">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a"
+                 alt="Women Fitness">
+            <div class="blog-info">
+                <span class="category">Fitness</span>
+                <h3>Fitness Tips for Every Woman</h3>
+                <p>
+                    Stay active, healthy and energetic with
+                    simple daily fitness activities.
+                </p>
+                <a href="women' s fitness.html">women' s fitness →</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+<section class="newsletter">
+    <h2>Subscribe to Our Newsletter</h2>
+    <p>Get the latest articles and updates directly in your inbox.</p>
+
+    <form>
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit">Subscribe</button>
+    </form>
+</section>
+<footer>
+    <h2>Woman<span>Life</span></h2>
+    <p>Empowering Women, Inspiring Lives.</p>
+    <p class="copyright">
+        © 2026 Woman Life. All Rights Reserved.
+    </p>
+</footer>
+
+</body>
+</html>

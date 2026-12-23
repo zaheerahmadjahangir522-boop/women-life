@@ -1,0 +1,251 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Woman Life - Hair Care</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fff8fa;
+    color: #444;
+}
+
+header {
+    background: #e75480;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #ffe0eb;
+}
+
+.hero {
+    height: 450px;
+    background: linear-gradient(
+        rgba(0,0,0,0.35),
+        rgba(0,0,0,0.35)
+    ),
+    url("1092615559634015144.jfif");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 50px 8%;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: #e75480;
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+.btn:hover {
+    background: #c92f60;
+}
+
+.about, .products, .tips, .contact {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+h2 {
+    color: #d6336c;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.about p {
+    line-height: 1.8;
+}
+
+.product-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    width: 280px;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #ddd;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card h3 {
+    color: #e31e53;
+    margin: 15px 0;
+}
+
+.card p {
+    padding-bottom: 10px;
+}
+
+.tips {
+    background: #ffe6ee;
+}
+
+.tip-box {
+    max-width: 600px;
+    margin: auto;
+    text-align: left;
+}
+
+.tip-box h3 {
+    color: #c92f60;
+    margin: 20px 0 8px;
+}
+
+.tip-box p {
+    line-height: 1.6;
+}
+
+.contact {
+    background: white;
+}
+
+.contact p {
+    margin: 12px;
+}
+
+footer {
+    background: #e75480;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+<body>
+
+<header>
+    <div class="logo">Woman Life</div>
+    <nav>
+        <a href="woman satety.html">woman satety</a>
+        <a href="inspiratipnal woman.html">inspiratipnal woman</a>
+        <a href="woman 's Rights.html">woman 's Rights</a>
+        <a href="skin care.html">skin care</a>
+        <a href="contact us .html">Contact us</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Beautiful Hair, Beautiful You</h1>
+        <p>Discover the secret of healthy, shiny and beautiful hair.</p>
+        <a href="#products" class="btn">Explore Now</a>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>About Hair Care</h2>
+    <p>
+        Take care of your hair with natural ingredients.
+        Give your hair the love and care it deserves.
+    </p>
+</section>
+
+<section class="products" id="products">
+    <h2>Our Hair Care Products</h2>
+
+    <div class="product-container">
+
+        <div class="card">
+            <img src="4 Ways to Prevent Hair Damage.jfif" alt="Hair Shampoo">
+            <h3>Hair Shampoo</h3>
+            <p>Clean and healthy hair.</p>
+        </div>
+
+        <div class="card">
+            <img src="Luxury Coconut Argan Rose Hair Oil Nourishing Strengthening Best Hair.jfif" alt="Hair Oil">
+            <h3>Hair Oil</h3>
+            <p>For strong and shiny hair.</p>
+        </div>
+
+        <div class="card">
+            <img src="Hair conditioner for smooth & shiny hair.jfif" alt="Hair Conditioner">
+            <h3>Hair Conditioner</h3>
+            <p>Soft and smooth hair.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="tips" id="tips">
+    <h2>Hair Care Tips</h2>
+    <div class="tip-box">
+        <h3>01. Use Natural Oils</h3>
+        <p>Apply suitable hair oil to keep your hair moisturized.</p>
+
+        <h3>02. Drink More Water</h3>
+        <p>Stay hydrated for overall health and healthy hair.</p>
+
+        <h3>03. Eat Healthy Food</h3>
+        <p>Eat fruits, vegetables and protein-rich foods.</p>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: womanlife@gmail.com</p>
+    <p>Follow us for more beauty tips!</p>
+</section>
+
+<footer>
+    <p>© 2026 Woman Life | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

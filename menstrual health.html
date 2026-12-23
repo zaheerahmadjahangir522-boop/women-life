@@ -1,0 +1,373 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Woman Life | Menstrual Health</title>
+    <link rel="stylesheet" href="menstrual.css">
+</head>
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fff8fb;
+    color: #444;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background: white;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #bd4383;
+}
+
+.logo span {
+    color: #8b5cf6;
+}
+nav a {
+    text-decoration: none;
+    color: #444;
+    margin-left: 18px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #d63384;
+}
+.hero {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    background: linear-gradient(
+        120deg,
+        #f9d9e9,
+        #f3e4ff,
+        #fff0f5
+    );
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: #76345f;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #bd4383;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    color: #62515c;
+}
+
+.btn {
+    display: inline-block;
+    background: #bd4383;
+    color: white;
+    padding: 14px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #87305f;
+    transform: translateY(-3px);
+}
+.intro {
+    padding: 75px 12%;
+    text-align: center;
+}
+
+h2 {
+    color: #a83f79;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.intro p {
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.9;
+    font-size: 16px;
+}
+.cycle {
+    padding: 70px 8%;
+    background: #fff0f6;
+    text-align: center;
+}
+
+.subtitle {
+    margin-bottom: 35px;
+    color: #777;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(180,70,130,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(180,70,130,0.15);
+}
+
+.number {
+    font-size: 32px;
+    color: #d45b9b;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #8c3c70;
+    margin-bottom: 15px;
+}
+
+.card p {
+    line-height: 1.7;
+    font-size: 14px;
+}
+.symptoms {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.symptom-box {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.symptom-box div {
+    background: #fce4ef;
+    padding: 30px 15px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.symptom-box div:hover {
+    background: #f8d2e4;
+    transform: scale(1.04);
+}
+
+.symptom-box h3 {
+    color: #a83f79;
+    margin: 12px 0;
+}
+
+.symptom-box p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+.tips {
+    background: #f5eaff;
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.tips-content {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.tip {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.tip h3 {
+    color: #a34889;
+    margin-bottom: 15px;
+}
+
+.tip p {
+    line-height: 1.7;
+    font-size: 14px;
+}
+.doctor {
+    padding: 70px 12%;
+    text-align: center;
+    background: #fff;
+}
+
+.doctor p {
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.9;
+}
+footer {
+    background: #78365e;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h2 {
+    color: white;
+}
+
+footer p {
+    margin: 10px 0;
+    font-size: 14px;
+}
+</style>
+<body>
+
+<header>
+    <div class="logo">Woman<span>Life</span></div>
+     <nav>
+            <a href="self care.html">self care</a>
+            <a href="woman health.html">woman health</a>
+            <a href="fashion style.html">fashion style</a>
+            <a href="beauty tipe.html">beauty tipe</a>
+            <a href="blog Articles.html">blog Articles</a>
+            <a href="career jobs.html">career jobs</a>
+        </nav>
+</header>
+<section class="hero">
+    <div class="hero-content">
+        <h1>Understand Your <span>Menstrual Health</span></h1>
+        <p>
+            Your menstrual health is an important part of your overall
+            well-being. Learn about your cycle, understand your body
+            and take care of yourself every day.
+        </p>
+        <a href="#learn" class="btn">Explore More</a>
+    </div>
+</section>
+<section class="intro" id="learn">
+    <h2>What is Menstrual Health?</h2>
+    <p>
+        Menstrual health refers to the physical, emotional and social
+        well-being related to the menstrual cycle. Understanding your
+        period helps you make informed decisions about your health.
+    </p>
+</section>
+<section class="cycle">
+    <h2>Understanding Your Menstrual Cycle</h2>
+    <p class="subtitle">
+        The menstrual cycle has four main phases.
+    </p>
+
+    <div class="cards">
+        <div class="card">
+            <div class="number">01</div>
+            <h3>Menstrual Phase</h3>
+            <p>The uterus sheds its lining, resulting in menstrual bleeding.</p>
+        </div>
+
+        <div class="card">
+            <div class="number">02</div>
+            <h3>Follicular Phase</h3>
+            <p>The body prepares an egg for release and the uterine lining begins to grow.</p>
+        </div>
+
+        <div class="card">
+            <div class="number">03</div>
+            <h3>Ovulation</h3>
+            <p>An ovary releases an egg, which may be fertilized.</p>
+        </div>
+
+        <div class="card">
+            <div class="number">04</div>
+            <h3>Luteal Phase</h3>
+            <p>Hormones prepare the uterus for a possible pregnancy.</p>
+        </div>
+    </div>
+</section>
+<section class="symptoms">
+    <h2>Common Period Symptoms</h2>
+    <div class="symptom-box">
+        <div>🌸 <h3>Abdominal Cramps</h3>
+        <p>Pain or discomfort in the lower abdomen.</p></div>
+
+        <div>🌸 <h3>Bloating</h3>
+        <p>A feeling of fullness or swelling in the stomach.</p></div>
+
+        <div>🌸 <h3>Mood Changes</h3>
+        <p>Emotional changes during the menstrual cycle.</p></div>
+
+        <div>🌸 <h3>Fatigue</h3>
+        <p>Feeling tired or low on energy.</p></div>
+    </div>
+</section>
+<section class="tips">
+    <h2>How to Take Care of Yourself</h2>
+    <div class="tips-content">
+        <div class="tip">
+            <h3>💗 Stay Hydrated</h3>
+            <p>Drink enough water throughout the day.</p>
+        </div>
+
+        <div class="tip">
+            <h3>💗 Eat Healthy</h3>
+            <p>Include fruits, vegetables and iron-rich foods.</p>
+        </div>
+
+        <div class="tip">
+            <h3>💗 Exercise</h3>
+            <p>Try gentle walking, stretching or yoga.</p>
+        </div>
+
+        <div class="tip">
+            <h3>💗 Get Enough Sleep</h3>
+            <p>Give your body enough time to rest.</p>
+        </div>
+    </div>
+</section>
+<section class="doctor">
+    <h2>When Should You See a Doctor?</h2>
+    <p>
+        Consult a healthcare professional if you experience very heavy
+        bleeding, severe pain, periods that suddenly become irregular,
+        or bleeding between periods.
+    </p>
+</section>
+<footer>
+    <h2>WomanLife</h2>
+    <p>Care for yourself. Understand your body. Love yourself.</p>
+    <p>© 2026 WomanLife. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

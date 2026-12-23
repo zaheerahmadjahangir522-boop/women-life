@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Woman Life - Beauty</title>
+    <link rel="stylesheet" href="beauty.css">
+</head>
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fff7fa;
+    color: #444;
+}
+
+header {
+    background: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px #ddd;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #d63384;
+}
+
+.logo span {
+    color: #8e44ad;
+}
+
+
+
+.hero {
+    height: 450px;
+    background: linear-gradient(
+        rgba(70, 20, 50, 0.35),
+        rgba(70, 20, 50, 0.35)
+    ),
+    url("https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=1400")
+    center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+}
+
+.hero-text {
+    color: white;
+    max-width: 550px;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #d63384;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #8e44ad;
+}
+
+.intro {
+    text-align: center;
+    padding: 55px 20px 30px;
+}
+
+.intro h2 {
+    color: #d63384;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.intro p {
+    color: #777;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 30px 7% 60px;
+}
+
+.card {
+    background: white;
+    text-align: center;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px #ead5df;
+    transition: 0.3s;
+    padding-bottom: 25px;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #d63384;
+    font-size: 23px;
+    margin: 20px 0 10px;
+}
+
+.card p {
+    padding: 0 15px;
+    line-height: 1.6;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.card a {
+    text-decoration: none;
+    background: #d63384;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 20px;
+}
+
+.quote {
+    background: #f8dce9;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.quote h2 {
+    color: #a52a68;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.quote p {
+    font-size: 18px;
+    color: #70405a;
+}
+
+footer {
+    background: #54243e;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+.navbar ul {
+    display: flex;
+        justify-content: flex-end;
+
+
+    list-style: none;
+    gap: 22px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #444;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover,
+.navbar ul li a.active {
+    color: #e91e63;
+}
+
+
+</style>
+<body>
+
+    <header>
+        <div class="logo">Woman <span>Life</span></div>
+        <nav class="navbar">
+    <ul>
+            <li><a href="parentting.html">parentting</a></li>
+            <li><a href="menstrual health.html">menstrual health</a></li>
+            <li><a href="women' s fitness.html">women' s fitness</a></li>
+            <li><a href="woman 's Rights.html"></a>woman 's Rights</a></a></li>
+            <li><a href="self care.html">self care</a></li>
+            <li><a href="relationships.html">relationships</a></li>
+        </ul>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Discover Your Natural Beauty</h1>
+            <p>Beauty begins with confidence and self-love.
+               Explore skincare, makeup and hair care tips.</p>
+            <a href="#beauty" class="btn">Explore Beauty</a>
+        </div>
+    </section>
+
+    <section class="intro" id="beauty">
+        <h2>Beauty & Care</h2>
+        <p>Take care of yourself and let your natural beauty shine.</p>
+    </section>
+
+    <section class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=500" alt="Skincare">
+            <h3>Skincare</h3>
+            <p>Learn simple skincare routines for healthy and glowing skin.</p>
+            <a href="#">Read More</a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=500" alt="Makeup">
+            <h3>Makeup</h3>
+            <p>Discover makeup ideas, beauty products and easy tutorials.</p>
+            <a href="#">Read More</a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?w=500" alt="Hair Care">
+            <h3>Hair Care</h3>
+            <p>Get tips for beautiful, shiny and healthy hair.</p>
+            <a href="#">Read More</a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=500" alt="Beauty Tips">
+            <h3>Beauty Tips</h3>
+            <p>Explore daily beauty tips to feel fresh and confident.</p>
+            <a href="#">Read More</a>
+        </div>
+
+    </section>
+
+    <section class="quote">
+        <h2>Beauty is Being Yourself</h2>
+        <p>"Your beauty shines brightest when you feel confident."</p>
+    </section>
+
+    <footer>
+        <h2>Woman Life</h2>
+        <p>Inspiring women to love, care and celebrate themselves.</p>
+        <p>© 2026 Woman Life | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>

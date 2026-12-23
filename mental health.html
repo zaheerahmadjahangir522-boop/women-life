@@ -1,0 +1,334 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Woman Life - Mental Health</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fff9fc;
+    color: #444;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+    box-shadow: 0 2px 10px #eee;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #d84d91;
+}
+
+.logo span {
+    color: #8956a5;
+}
+nav a {
+    text-decoration: none;
+    color: #444;
+    margin-left: 18px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #d63384;
+}
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 10%;
+    background: linear-gradient(120deg, #ffe4f0, #eee3ff);
+    gap: 40px;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: #873d78;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #d84d91;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #a93673;
+}
+
+.hero-image img {
+    width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 10px solid white;
+}
+.intro {
+    text-align: center;
+    padding: 60px 15%;
+}
+
+h2 {
+    color: #a44785;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.intro p {
+    line-height: 1.8;
+    font-size: 17px;
+}
+.topics {
+    padding: 60px 8%;
+    text-align: center;
+    background: #fff0f6;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px #e8d9e4;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.emoji {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #a44785;
+    margin-bottom: 15px;
+}
+
+.card p {
+    line-height: 1.7;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.card a {
+    color: #d84d91;
+    text-decoration: none;
+    font-weight: bold;
+}
+.selfcare {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.care-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.care-content div {
+    background: #f4e9ff;
+    padding: 22px;
+    border-radius: 12px;
+    font-size: 16px;
+}
+.quote {
+    text-align: center;
+    padding: 60px 10%;
+    background: #e3d9eb;
+}
+
+.quote p {
+    font-size: 19px;
+    font-style: italic;
+    line-height: 1.8;
+}
+.help {
+    text-align: center;
+    padding: 60px 15%;
+}
+
+.help p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.help a {
+    display: inline-block;
+    background: #d84d91;
+    color: white;
+    padding: 13px 30px;
+    text-decoration: none;
+    border-radius: 25px;
+}
+footer {
+    background: #75436f;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    line-height: 2;
+}
+
+footer h2 {
+    color: rgb(179, 104, 104);
+}
+</style>
+<body>
+
+<header>
+    <div class="logo">Woman<span>Life</span></div>
+    <nav>
+            <a href="relationships.html">relationships</a>
+            <a href="beauty tipe.html">beauty tipe</a>
+            <a href="fashion style.html">fashion style</a>
+            <a href="parentting.html">parentting</a>
+            <a href="blog Articles.html">blog Articles</a>
+            <a href="career jobs.html">career jobs</a>
+        </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Your Mental Health Matters</h1>
+        <p>
+            Take care of your mind, embrace your emotions
+            and discover the power of self-love.
+            You deserve happiness and peace.
+        </p>
+    </div>
+    <div class="hero-image">
+        <img src="Young woman practicing meditation _ Free Photo.jpg"
+             alt="Woman smiling">
+    </div>
+</section>
+
+<section class="intro">
+    <h2>Welcome to Your Safe Space</h2>
+    <p>
+        Mental health is just as important as physical health.
+        Every woman deserves emotional support, understanding
+        and a healthy mind.
+    </p>
+</section>
+
+<section class="topics" id="topics">
+    <h2>Explore Mental Health Topics</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="emoji"></div>
+            <h3>Stress Management</h3>
+            <p>Learn simple ways to reduce stress
+            and bring peace into your daily life.</p>
+            <a href="#">Read More</a>
+        </div>
+
+        <div class="card">
+            <div class="emoji"></div>
+            <h3>Anxiety Awareness</h3>
+            <p>Understand anxiety and discover
+            healthy ways to manage your feelings.</p>
+            <a href="#">Read More</a>
+        </div>
+
+        <div class="card">
+            <div class="emoji"></div>
+            <h3>Self Love</h3>
+            <p>Learn to appreciate yourself,
+            build confidence and accept who you are.</p>
+            <a href="#">Read More</a>
+        </div>
+
+        <div class="card">
+            <div class="emoji"></div>
+            <h3>Mindfulness</h3>
+            <p>Practice mindfulness and enjoy
+            the present moment with a calm mind.</p>
+            <a href="#">Read More</a>
+        </div>
+
+    </div>
+</section>
+
+<section class="selfcare">
+    <h2>Simple Ways to Care for Your Mind</h2>
+    <div class="care-content">
+        <div> Get enough sleep</div>
+        <div> Eat healthy food</div>
+        <div> Spend time with loved ones</div>
+        <div> Practice meditation</div>
+        <div> Share your feelings</div>
+        <div> Take time for yourself</div>
+    </div>
+</section>
+
+<section class="quote">
+    <h2>You Are Stronger Than You Think!</h2>
+    <p>
+        "Taking care of your mental health is not selfish.
+        It is an essential part of loving yourself."
+    </p>
+</section>
+
+<section class="help">
+    <h2>You Are Not Alone</h2>
+    <p>
+        If you are struggling emotionally, talking to
+        someone you trust or a qualified mental health
+        professional can be a helpful first step.
+    </p>
+    <a href="#">Get Support</a>
+</section>
+
+<footer>
+    <h2>WomanLife</h2>
+    <p>Empowering Women | Inspiring Lives</p>
+    <p> 2026 WomanLife. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
